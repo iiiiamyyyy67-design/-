@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "outlineshine",
+  "version": "${version}",
+  "name": "Outline Shine",
+  "description": "Цветная пульсирующая обводка блока со свечением.",
+  "environment": "client",
+  "entrypoints": { "client": ["outlineshine.OutlineShineClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
